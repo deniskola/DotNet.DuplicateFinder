@@ -6,7 +6,7 @@
 		<Nullable>enable</Nullable>
 
 		<!-- NuGet package metadata -->
-		<PackageId>DotNet.DuplicateFinder</PackageId>
+		<PackageId>DuplicateFinderToolkit</PackageId>
 		<Version>1.0.0</Version>
 		<Authors>Denis Kolaj</Authors>
 		<Description>A lightweight .NET library for detecting duplicate objects and records using customizable matching strategies.</Description>
